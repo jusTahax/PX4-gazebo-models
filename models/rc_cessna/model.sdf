@@ -914,6 +914,11 @@
       <rotorVelocitySlowdownSim>10</rotorVelocitySlowdownSim>
       <motorType>velocity</motorType>
     </plugin>
+    <!-- dogfight: ground truth. /model/<model_adi>/odometry, world ENU poz + govde hizi, sim zamani damgali -->
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <dimensions>3</dimensions>
+      <odom_publish_frequency>50</odom_publish_frequency>
+    </plugin>
     <static>0</static>
   </model>
 </sdf>
